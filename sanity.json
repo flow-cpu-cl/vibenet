@@ -1,0 +1,10 @@
+{
+  "root": true,
+  "project": {
+    "name": "VIBE NET"
+  },
+  "api": {
+    "projectId": "f43hl8zt",
+    "dataset": "production"
+  }
+}
