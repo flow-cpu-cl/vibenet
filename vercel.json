@@ -1,15 +1,4 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
-  "framework": "vite",
-  "env": [
-    {
-      "key": "VITE_SANITY_PROJECT_ID",
-      "value": "f43hl8zt"
-    },
-    {
-      "key": "VITE_SANITY_DATASET",
-      "value": "production"
-    }
-  ]
+  "outputDirectory": "dist"
 }
